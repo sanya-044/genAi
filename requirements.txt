@@ -1,0 +1,25 @@
+
+# Core LLM framework
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# Providers
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-mistralai
+
+# Embeddings / Vector DB
+faiss-cpu
+tiktoken
+
+# Env & Utilities
+python-dotenv
+pydantic
+requests
+
+# Optional but recommended
+fastapi
+uvicorn
